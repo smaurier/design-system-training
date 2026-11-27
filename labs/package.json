@@ -25,32 +25,36 @@
     "check:06": "tsc --noEmit -p lab-06-dark-mode-par-les-tokens",
     "lab:07": "vitest run --typecheck --root lab-07-migrer-storybook",
     "solution:07": "vitest run --typecheck --root lab-07-migrer-storybook --config vitest.solution.config.ts",
-    "check:07": "tsc --noEmit -p lab-07-migrer-storybook"
+    "check:07": "tsc --noEmit -p lab-07-migrer-storybook",
+    "lab:08": "vitest run --typecheck --root lab-08-tamagui-de-zero",
+    "solution:08": "vitest run --typecheck --root lab-08-tamagui-de-zero --config vitest.solution.config.ts",
+    "check:08": "tsc --noEmit -p lab-08-tamagui-de-zero"
   },
   "engines": {
     "node": ">=22.12.0"
   },
   "devDependencies": {
+    "@radix-ui/react-dialog": "1.1.23",
+    "@radix-ui/react-slot": "1.3.3",
     "@storybook/addon-a11y": "10.6.0",
     "@storybook/react-vite": "10.6.0",
+    "@tamagui/core": "3.3.3",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
     "@testing-library/user-event": "^14.6.1",
+    "@types/jest-axe": "^3.5.9",
     "@types/node": "^24.0.0",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "@vitejs/plugin-react": "6.1.1",
     "class-variance-authority": "0.7.1",
     "jest-axe": "11.0.0",
-    "@types/jest-axe": "^3.5.9",
     "jsdom": "30.1.1",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "storybook": "10.6.0",
     "typescript": "7.0.2",
     "vite": "^8.3.0",
-    "vitest": "5.0.1",
-    "@radix-ui/react-slot": "1.3.3",
-    "@radix-ui/react-dialog": "1.1.23"
+    "vitest": "5.0.1"
   }
 }
